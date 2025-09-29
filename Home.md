@@ -1,13 +1,12 @@
-# Proyecto 1
+# Wiki del Laboratorio 2: Agrupación
 
-## 📓 Etapa 1 del proyecto
-A continuación se encuentra el notebook donde se realizó la primera etapa del proyecto:  
-[**proyecto1.ipynb**](https://github.com/aneira3/Proyecto-BI/blob/main/proyecto1.ipynb)
-
+## 📓 Laboratorio 2
+A continuación se encuentra el notebook donde se realizó el laboratorio de agrupación:  
+[lab2.ipynb](https://github.com/aneira3/Laboratorio2_BI/blob/main/lab2.ipynb)
 ---
 
 ## 📊 Diapositivas de los resultados del modelo
 Aquí se encuentra la presentación con el resumen del proyecto y la selección del mejor modelo:  
-[**resultadosModeloNaiveBayes.xlsx**](https://github.com/aneira3/Proyecto-BI/blob/main/resultadosModeloNaiveBayes.xlsx)
+...
 
 ---
